@@ -483,13 +483,40 @@
 # print("except")   
 
 # case 11
-try:
-    print("try")
-except:
-    print("except") 
+# try:
+#     print("try")
+# except:
+#     print("except") 
 
-if 10>20:
-    print("if")
-else:
-    print("else")       
+# if 10>20:
+#     print("if")
+# else:
+#     print("else")       
         
+
+# class Student:
+#     def __init__(self):
+#         self.__marks=90
+
+#     def show(self):
+#             print(self.__marks)
+
+# class College(Student):
+#     def __init__(self):
+#         super().__init__()
+
+# c1=College()
+# c1.show()
+
+
+# a = int(input("Enter Number:"))
+
+# if a % 2 == 0:
+#     print("Number is even ")
+# else:
+#      print("Number is odd")
+
+num = int(input("Enter a number"))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num*i)
