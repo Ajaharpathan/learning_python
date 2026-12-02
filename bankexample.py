@@ -1,8 +1,10 @@
 
 class Bank:
     def __init__(self):
-        self.loan = 500000
-        self.years = 5
+        self.loan=int(input("Enter loan amount:"))
+        self.years=int(input("Enter Number of years:"))
+        # self.loan = 500000
+        # self.years = 5
 
     def display(self):
         print("Loan Amount:", self.loan)
