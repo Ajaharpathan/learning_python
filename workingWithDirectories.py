@@ -14,7 +14,7 @@ for dirpath, dirname, filenames in os.walk('.'):
 # os.popen('copy Test.txt ListFile.txt')
 
 
-#5. listDirectory
+#5. listDirectory 
 # print(os.listdir("C:\learningpython\learning_python"))
 
 
