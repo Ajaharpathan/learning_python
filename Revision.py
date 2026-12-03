@@ -516,7 +516,22 @@
 # else:
 #      print("Number is odd")
 
-num = int(input("Enter a number"))
+# num = int(input("Enter a number"))
 
-for i in range(1, 11):
-    print(num, "x", i, "=", num*i)
+# for i in range(1, 11):
+#     print(num, "x", i, "=", num*i)
+
+
+import time
+from threading import *
+def doubles(numbers):
+    for i in numbers:
+        time.sleep(1)
+        print("double is: ", 2*i)
+
+numbers=[2,3,4,5,6,7]
+th1=Thread(target=doubles,args=(numbers,))
+begintime=time.time()
+th1.start()
+th1.join()
+
