@@ -3,7 +3,7 @@ import time
 #6.join
 def f1():
    for i in range(5):
-     time.sleep(5)
+     time.sleep(5) 
      print("Child1 thread name:",current_thread().name)
 
 th1 = Thread(target=f1)
@@ -11,8 +11,9 @@ th1.start()
 #th1.join()
 th1.join(12)
 for i in range(5):
-    time.sleep(5)
+    time.sleep(5) 
     print("thread name:", current_thread().name)
+    
 
 
 #5.is_alive
