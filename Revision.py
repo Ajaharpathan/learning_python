@@ -522,16 +522,42 @@
 #     print(num, "x", i, "=", num*i)
 
 
-import time
-from threading import *
-def doubles(numbers):
-    for i in numbers:
-        time.sleep(1)
-        print("double is: ", 2*i)
+# import time
+# from threading import *
+# def doubles(numbers):
+#     for i in numbers:
+#         time.sleep(1)
+#         print("double is: ", 2*i)
 
-numbers=[2,3,4,5,6,7]
-th1=Thread(target=doubles,args=(numbers,))
-begintime=time.time()
-th1.start()
-th1.join()
+# numbers=[2,3,4,5,6,7]
+# th1=Thread(target=doubles,args=(numbers,))
+# begintime=time.time()
+# th1.start()
+# th1.join()
+
+import re
+
+# p=input("Enter your patter: ")
+# s1=input("Enter your main string: ")
+# pattern=re.compile(s1)
+# matches=pattern.finditer(s1)
+# counter = 0
+# for i in matches:
+#     print("Starting index is: ", i.start())
+#     print("Main string is: ", i.group())
+#     print("Ending index is: ", i.end())
+#     print("-------------")
+#     counter+=1
+
+# print(counter)
+
+pattern=("python")
+s1="python is easy, python is cool"
+matches=re.finditer(pattern, s1)
+for i in matches:
+    print("Starting endex: ", i.start())
+    print("Man string is: ", i.group())
+    print("Ending index is: ", i.end())
+
+print(matches)
 
