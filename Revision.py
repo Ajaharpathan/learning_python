@@ -551,13 +551,13 @@ import re
 
 # print(counter)
 
-pattern=("python")
-s1="python is easy, python is cool"
-matches=re.finditer(pattern, s1)
-for i in matches:
-    print("Starting endex: ", i.start())
-    print("Man string is: ", i.group())
-    print("Ending index is: ", i.end())
+# pattern=("python")
+# s1="python is easy, python is cool"
+# matches=re.finditer(pattern, s1)
+# for i in matches:
+#     print("Starting endex: ", i.start())
+#     print("Man string is: ", i.group())
+#     print("Ending index is: ", i.end())
 
-print(matches)
+# print(matches)
 

@@ -1,12 +1,14 @@
 import re
 import urllib, urllib.request
 
-s="https://www.google.com"
-u=urllib.request.urlopen(s)
-data=str(u.read())
-# print(data)
-title=re.findall("<title>(.*)</title>", data)
-print(title)
+
+
+# s="https://www.google.com"
+# u=urllib.request.urlopen(s)
+# data=str(u.read())
+# # print(data)
+# title=re.findall("<title>(.*)</title>", data)
+# print(title)
 
 # f1=open('abc.txt','r')
 # f2=open('abc1.txt', 'w')
